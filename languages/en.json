@@ -98,6 +98,13 @@
             "budget": "Budget: {{amount}}",
             "dailyTipTitle": "Your daily amount",
             "dailyTip": "To stay on budget until the end of the month, you can spend <bold>{{amount}}</bold> a day.",
+            "overTipWants_one": "You're <bold>{{amount}}</bold> over with {{count}} day left. Pausing <bold>wants</bold> for the rest of the month is the quickest way to keep the gap from growing.",
+            "overTipWants_other": "You're <bold>{{amount}}</bold> over with {{count}} days left. Pausing <bold>wants</bold> for the rest of the month is the quickest way to keep the gap from growing.",
+            "overTipEssentials_one": "You're <bold>{{amount}}</bold> over with {{count}} day left. Try to stick to <bold>essentials only</bold> for the rest of the month.",
+            "overTipEssentials_other": "You're <bold>{{amount}}</bold> over with {{count}} days left. Try to stick to <bold>essentials only</bold> for the rest of the month.",
+            "budgetUsedUp": "You've used your whole budget. Try to stick to <bold>essentials only</bold> for the rest of the month.",
+            "savingsTipTitle": "Ahead on savings",
+            "savingsTip": "You're <bold>{{amount}}</bold> over budget, but only because of your savings. Without them you'd be within budget. Nice work!",
             "spentSoFar": "Spent so far",
             "target": "Target {{percent}}%"
         },
