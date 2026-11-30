@@ -79,7 +79,11 @@ function HomePage() {
             </Pressable>
           </View>
         </View>
-        <SmartInsightCard remaining={remaining} />
+        <SmartInsightCard
+          remaining={remaining}
+          wants={expenseSummary.wants}
+          savings={expenseSummary.savings}
+        />
       </ScrollView>
     </View>
   );
